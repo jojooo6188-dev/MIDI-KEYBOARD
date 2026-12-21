@@ -1,5 +1,11 @@
-﻿Designator,Footprint,Quantity,Value,LCSC Part #
-J1,MIDI KEYS,1,Conn_01x07_MountingPin,
-"SW1, SW2, SW3",Kailh Choc Low-Profile Switches,3,SW_Push,
-SW4,RotaryEncoder_Alps_EC11E_Vertical_H20mm,1,RotaryEncoder_Switch_MP,
-U1,Waveshare ESP32-S3-Zero,1,Waveshare ESP32-S3-ZERO,
+﻿| Name | Count | Price | Link |
+| :--- | :---: | :---: | :--- |
+| Waveshare ESP32-S3-Zero | 1 | | |
+| Cherry MX Key Switches | 3 | | |
+| EC11 Rotary Encoder | 1 | | |
+| Slide Potentiometer | 2 | | |
+| SK6812 Mini Addressable RGB LED | 4 | | |
+| 100 nF Ceramic Capacitor (0.1 µF) | 1 | | |
+| Custom PCB (with 4 capacitive touch pads) | 1 | | |
+| Keycaps (for Cherry MX switches) | 3 | | |
+| Rotary Encoder Knob | 1 | | |
